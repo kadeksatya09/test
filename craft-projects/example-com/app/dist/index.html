@@ -9,6 +9,7 @@
     --bg: #eeeeee;
     --text: #000000;
     --link: #0000ee;
+    --header: #0000ee;
     --font: system-ui, sans-serif;
     --content: 416px;
     --pad-top: 225px;
@@ -33,6 +34,8 @@
     margin: calc(-1 * var(--icon)) auto 0;
     opacity: .55;
   }
+  .icon, p.lead { color: var(--header); }
+  .icon { opacity: 1; }
   p { margin: 16px 0; }
   p.alt { font-size: 14px; margin: 14px 0; opacity: .6; }
   .more { margin: 0; }
@@ -48,7 +51,7 @@
     <path d="M28.5 14 v5 l-1.5 3" stroke-linecap="round"/>
     <path d="M33.5 14 v5 l-1.5 3" stroke-linecap="round"/>
   </svg>
-  <p>This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.</p>
+  <p class="lead">This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.</p>
   <p class="alt" lang="ar" dir="rtl">هذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة.</p>
   <p class="alt" lang="zh">该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。</p>
   <p class="alt" lang="fr">L’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable. Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter.</p>

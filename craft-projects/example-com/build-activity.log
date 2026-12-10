@@ -86,3 +86,43 @@
 03:55:02 stage Ready: about 100% like the original, 3 of 3 claims hold.
 03:55:02 stage What a build made of plain files can't carry over, from the capture of 1 page(s): - Seen: no forms, sign-ins, payments or bookings. - Not seen: sign-ins, payments, bookings. The capture looked at 1 page(s) in one state, without using them, so that isn't proof the site has none. - Pictures: none seen in the captured pages.
 03:55:02 stage Ready: about 100% like the original, 3 of 3 claims hold.
+--- Craft Anything 0.7.0: a run started 2026-12-10 03:58:22 UTC ---
+03:58:22 stage Getting the builder ready…
+03:58:22 stage Improving the build…
+03:58:22 note  Asking Claude Code…
+03:58:28 said  The page has no separate header bar, so I'll treat the top part (the book icon and the main English notice) as the header and make it blue.
+03:58:28 start Editing src/index.html
+03:58:28 done  Editing src/index.html: The file /home/user/test/craft-projects/example-com/app/src/index.html has been updated successfully. (file state is current in your context — no need to Read it back)
+03:58:29 start Editing src/index.html
+03:58:29 done  Editing src/index.html: The file /home/user/test/craft-projects/example-com/app/src/index.html has been updated successfully. (file state is current in your context — no need to Read it back)
+03:58:29 start Editing src/index.html
+03:58:29 done  Editing src/index.html: The file /home/user/test/craft-projects/example-com/app/src/index.html has been updated successfully. (file state is current in your context — no need to Read it back)
+03:58:32 start Running cd app && npm run build
+03:58:32 start rebuild check
+03:58:32 done  Running cd app && npm run build: > example-domain-rebuild@1.0.0 build > node build.mjs Built to dist/
+03:58:32 stage The builder is checking its work against the original…
+03:58:32 stage Checking its work (1 of 1): web-visual…
+03:58:32 note  Preview at http://127.0.0.1:39795/
+03:58:32 start web site open
+03:58:33 done  web site open (1 s)
+03:58:33 start web site capture
+03:58:37 done  web site capture (3 s)
+03:58:37 start web pixels compare
+03:58:37 done  web pixels compare
+03:58:37 start web pixels compare
+03:58:37 done  web pixels compare
+03:58:37 start web pixels compare
+03:58:37 done  web pixels compare
+03:58:37 stage The builder checked its work: about 98% like the original, 3 of 3 claims hold.
+03:58:37 done  rebuild check (5 s): {"result":{"project":"/home/user/test/craft-projects/example-com","report":"web-visual: passed, 98% alike (needs 90%) — 1440 px: 99% alike (layout 99%, detail 100%; page height 900 vs 900 px); 768 px:
+03:58:39 start Reading checks/round-0/screenshot-1440.png
+03:58:39 done  Reading checks/round-0/screenshot-1440.png
+03:58:42 said  I made the top of the page blue: the book icon and the main English message are now the same blue as the "Learn more" link. The page has no separate header bar, so I treated that top part as the header. If you meant a solid blue bar across the top of the page, I can add one instead. The page builds without errors and still passes Craft Anything's comparison with the original, scoring 98% alike, as expected now that the colour is different.
+03:58:42 note  The builder's turn ended (134281 tokens in, 1108 out)
+03:58:42 stage Checking the build against the original…
+03:58:42 note  Nothing the check looks at has changed since it last worked, so its results stand.
+03:58:42 done  Check web-visual: 1440 px: 99% alike (layout 99%, detail 100%; page height 900 vs 900 px); 768 px: 99% alike (layout 97%, detail 100%; page height 900 vs 900 px); 390 px: 98% alike (layout 95%, detail 100%; page height 935 vs 935 px); text 100% alike
+03:58:42 note  Preview at http://127.0.0.1:39795/
+03:58:42 stage Ready: about 98% like the original, 3 of 3 claims hold.
+03:58:42 stage What a build made of plain files can't carry over, from the capture of 1 page(s): - Seen: no forms, sign-ins, payments or bookings. - Not seen: sign-ins, payments, bookings. The capture looked at 1 page(s) in one state, without using them, so that isn't proof the site has none. - Pictures: none seen in the captured pages.
+03:58:42 stage Ready: about 98% like the original, 3 of 3 claims hold.

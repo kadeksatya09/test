@@ -1,0 +1,171 @@
+{
+  "id": "ev_eaa7069cae0858498f98d07b0df07f46e7f0804af7d2f8483575a8b10c7f0c16",
+  "subject": {
+    "kind": "website",
+    "name": "http://127.0.0.1:39795/"
+  },
+  "operation": "web_site_capture",
+  "params": {
+    "include_html": false,
+    "max_height": 12000,
+    "noise_pass": false,
+    "visitor_view": true,
+    "widths": [
+      1440,
+      768,
+      390
+    ]
+  },
+  "result": {
+    "counts": {
+      "forms": 0,
+      "headings": 0,
+      "images": 0,
+      "links": 1,
+      "outline": 9
+    },
+    "design": {
+      "backgrounds": [
+        {
+          "count": 1,
+          "value": "#eeeeee"
+        }
+      ],
+      "font_sizes": [
+        {
+          "count": 5,
+          "value": "14px"
+        },
+        {
+          "count": 2,
+          "value": "16px"
+        }
+      ],
+      "font_weights": [
+        {
+          "count": 7,
+          "value": "400"
+        }
+      ],
+      "fonts": [
+        {
+          "count": 7,
+          "value": "system-ui, sans-serif"
+        }
+      ],
+      "max_widths": [
+        {
+          "count": 1,
+          "value": "416px"
+        }
+      ],
+      "radii": [],
+      "shadows": [],
+      "spacing": [
+        {
+          "count": 10,
+          "value": "14px"
+        },
+        {
+          "count": 3,
+          "value": "32px"
+        },
+        {
+          "count": 2,
+          "value": "16px"
+        },
+        {
+          "count": 1,
+          "value": "225px"
+        },
+        {
+          "count": 1,
+          "value": "-44px"
+        }
+      ],
+      "text_colors": [
+        {
+          "count": 5,
+          "value": "#000000"
+        },
+        {
+          "count": 2,
+          "value": "#0000ee"
+        }
+      ]
+    },
+    "files": [
+      "README.md",
+      "capture.json"
+    ],
+    "html_bytes": 0,
+    "output_directory": "/home/user/test/craft-projects/example-com/checks/round-0",
+    "own_browser": false,
+    "screenshots": [
+      {
+        "css_width": 1440,
+        "cut": false,
+        "file": "screenshot-1440.png",
+        "height": 900,
+        "sha256": "92a59f200dfec42520e23ee4ab0c92a3f4b32e4f38222fac19a5210f2b4d6df0",
+        "width": 1440
+      },
+      {
+        "css_width": 768,
+        "cut": false,
+        "file": "screenshot-768.png",
+        "height": 900,
+        "sha256": "c654346e38666884f8cc3a49e51485ba5c833805f63858539f87f155fd692483",
+        "width": 768
+      },
+      {
+        "css_width": 390,
+        "cut": false,
+        "file": "screenshot-390.png",
+        "height": 935,
+        "sha256": "cc7a338310a0b299b18e93a124b72067ec80e11e3e80c9e3ae21ae511246a56a",
+        "width": 390
+      }
+    ],
+    "sign_in_page": false,
+    "signed_in": false,
+    "signed_in_site": null,
+    "title": "Example Domain",
+    "url": "http://127.0.0.1:39795/"
+  },
+  "summary": "Captured http://127.0.0.1:39795/: 3 screenshot(s), 9 outline items, 0 headings, 0 images, 1 links, 0 forms → /home/user/test/craft-projects/example-com/checks/round-0.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "one_state",
+      "message": "One state of the page: menus, dialogs and content behind interactions are not opened."
+    },
+    {
+      "code": "visitor_view",
+      "message": "Clean room: only what a visitor sees was kept (screenshots, visible text, measured layout and styles); not the page's HTML, CSS rules, scripts, requests or errors."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "http://127.0.0.1:39795/"
+    },
+    {
+      "kind": "path",
+      "value": "/home/user/test/craft-projects/example-com/checks/round-0"
+    }
+  ],
+  "links": []
+}

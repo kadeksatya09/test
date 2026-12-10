@@ -8,15 +8,15 @@
   },
   "stack": "Builder's choice",
   "status": "ready",
-  "note": "Ready: about 100% like the original, 3 of 3 claims hold.",
+  "note": "Ready: about 98% like the original, 3 of 3 claims hold.",
   "created_ms": 1796874784685,
-  "updated_ms": 1796874902535,
+  "updated_ms": 1796875122583,
   "checks": [
     {
       "round": 1,
       "check": "web-visual",
       "passed": true,
-      "similarity": 99.93229769495701,
+      "similarity": 99.932297694957,
       "note": "1440 px: 100% alike (layout 100%, detail 100%; page height 900 vs 900 px); 768 px: 100% alike (layout 100%, detail 100%; page height 900 vs 900 px); 390 px: 100% alike (layout 100%, detail 100%; page height 935 vs 935 px); text 100% alike",
       "artifacts": [
         "checks/round-0/screenshot-1440.png",
@@ -38,6 +38,33 @@
           "passed": true
         }
       ]
+    },
+    {
+      "round": 2,
+      "check": "web-visual",
+      "passed": true,
+      "similarity": 98.46869595853296,
+      "note": "1440 px: 99% alike (layout 99%, detail 100%; page height 900 vs 900 px); 768 px: 99% alike (layout 97%, detail 100%; page height 900 vs 900 px); 390 px: 98% alike (layout 95%, detail 100%; page height 935 vs 935 px); text 100% alike",
+      "artifacts": [
+        "checks/round-0/screenshot-1440.png",
+        "checks/round-0/screenshot-768.png",
+        "checks/round-0/screenshot-390.png"
+      ],
+      "at_ms": 1796875117749,
+      "claims": [
+        {
+          "title": "The start page doesn't scroll sideways at 1440 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 768 px",
+          "passed": true
+        },
+        {
+          "title": "The start page doesn't scroll sideways at 390 px",
+          "passed": true
+        }
+      ]
     }
   ],
   "agent_session": "ead562de-32f7-4c29-a8f7-9dcfe1294103",
@@ -45,7 +72,7 @@
   "agent_session_deep": false,
   "capture_deep": false,
   "allowed_actions": [],
-  "last_reply": "I've studied the captured page: one centered column with a small book icon, six short notice paragraphs in different languages, and a link. Next I'll build it.The page is built. Next I'll compare it with the original.I rebuilt the page: a light grey background with one centered column holding a small book icon, the main notice, the same notice in five other languages in softer grey text, and a blue \"Learn more\" link. Craft Anything's check scored it 100% alike at desktop, tablet and phone widths, with the same page height and wording, and the page doesn't scroll sideways on a phone. I drew the book icon myself rather than copying the original, so it's close but not identical. I kept the original notice text because it's short and the page is mostly that text. One idea for next time: ask for a dark-mode version, or a version with your own message and logo in the same simple layout.",
+  "last_reply": "The page has no separate header bar, so I'll treat the top part (the book icon and the main English notice) as the header and make it blue.I made the top of the page blue: the book icon and the main English message are now the same blue as the \"Learn more\" link. The page has no separate header bar, so I treated that top part as the header. If you meant a solid blue bar across the top of the page, I can add one instead. The page builds without errors and still passes Craft Anything's comparison with the original, scoring 98% alike, as expected now that the colour is different.",
   "asset_budget_usd": 5.0,
   "build_budget_usd": 10.0,
   "generate_assets": false,
