@@ -1,30 +1,30 @@
 {
-  "revision": 1,
+  "revision": 3,
   "brief": null,
   "plan": [
     {
       "title": "Decide the rules and numbers of the snake game",
-      "status": "doing"
+      "status": "done"
     },
     {
       "title": "Build the playing field, snake and food",
-      "status": "todo"
+      "status": "done"
     },
     {
       "title": "Add score, game over and restart",
-      "status": "todo"
+      "status": "done"
     },
     {
       "title": "Add automatic picture and play test",
-      "status": "todo"
+      "status": "done"
     },
     {
       "title": "Check the result and fix what differs",
-      "status": "todo"
+      "status": "done"
     }
   ],
   "hypotheses": [],
   "findings": [],
   "handoff": null,
-  "updated": "2026-12-10T03:55:22Z"
+  "updated": "2026-12-10T03:58:06Z"
 }

@@ -1,6 +1,9 @@
 {
   "version": 2,
-  "fingerprint": "4d012e8324486ddbe836f07cd35066e3c3ab4c1c1851111d6ae00d89c36365a3",
+  "fingerprint": "cad24ac72a68c1014ed9ee1def130056ab359a7400964cffd37733cedca44c05",
   "unchanged_turns": 0,
-  "checked": null
+  "checked": {
+    "key": "d050e46939f5c003547496f3396a7c75aac7097e71fead650714090b51466cd1",
+    "round": 1
+  }
 }

@@ -1,6 +1,6 @@
 {
   "id": "unk_b7537bb034b65137",
-  "revision": 1,
+  "revision": 2,
   "question": "Which classic snake rules does the person want: walls kill (classic) or the snake wraps around edges; grid size and speed?",
   "severity": "low",
   "domain": "mechanics",
@@ -10,5 +10,6 @@
     "Person feedback after playing the first version"
   ],
   "evidence_for": [],
-  "evidence_against": []
+  "evidence_against": [],
+  "resolution": "Not settled: there is no original to look at, so only the person can answer. Meanwhile I picked the classic rules (estimated): walls end the game, 24x18 grid, 8 moves/s rising 0.25 per food up to 20. All of these are marked estimated in the mechanics sheet."
 }
