@@ -1,0 +1,14 @@
+{
+  "id": "unk_a4de5b2a06387003",
+  "revision": 2,
+  "question": "Where should contact form messages be delivered? The site is a plain static page with no server.",
+  "severity": "high",
+  "domain": "behaviour",
+  "status": "resolved",
+  "probes": [
+    "Ask the person: open their email app, use a form service, or demo-only"
+  ],
+  "evidence_for": [],
+  "evidence_against": [],
+  "resolution": "The person asked the builder to decide. Chosen: open the visitor's email app (mailto) with the message pre-filled. The recipient address is a placeholder (hello@example.com) until the person gives the real one."
+}
