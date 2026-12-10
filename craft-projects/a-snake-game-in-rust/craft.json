@@ -1,0 +1,23 @@
+{
+  "version": 8,
+  "name": "A snake game in Rust",
+  "request": "A snake game in Rust",
+  "target": {
+    "kind": "none"
+  },
+  "stack": "Rust + macroquad",
+  "status": "building",
+  "note": "Building the first version…",
+  "created_ms": 1796874911269,
+  "updated_ms": 1796874911392,
+  "checks": [],
+  "agent_session": null,
+  "agent_session_by": "claude-code",
+  "capture_deep": false,
+  "allowed_actions": [],
+  "last_reply": "",
+  "asset_budget_usd": 5.0,
+  "build_budget_usd": 10.0,
+  "generate_assets": false,
+  "builder": "Claude Code"
+}

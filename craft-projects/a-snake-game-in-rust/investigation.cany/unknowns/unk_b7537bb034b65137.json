@@ -1,0 +1,14 @@
+{
+  "id": "unk_b7537bb034b65137",
+  "revision": 1,
+  "question": "Which classic snake rules does the person want: walls kill (classic) or the snake wraps around edges; grid size and speed?",
+  "severity": "low",
+  "domain": "mechanics",
+  "status": "open",
+  "probes": [
+    "Ask the person with core_person_ask if they mention a preference",
+    "Person feedback after playing the first version"
+  ],
+  "evidence_for": [],
+  "evidence_against": []
+}
