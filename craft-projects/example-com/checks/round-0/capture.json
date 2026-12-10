@@ -1,0 +1,334 @@
+{
+  "a11y": {
+    "images_without_alt": 0,
+    "landmarks": {
+      "main": 1
+    },
+    "lang": "en",
+    "unnamed_controls": 0,
+    "unnamed_examples": []
+  },
+  "assets": {
+    "images": []
+  },
+  "design": {
+    "backgrounds": [
+      {
+        "count": 1,
+        "value": "#eeeeee"
+      }
+    ],
+    "font_sizes": [
+      {
+        "count": 5,
+        "value": "14px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      }
+    ],
+    "font_weights": [
+      {
+        "count": 7,
+        "value": "400"
+      }
+    ],
+    "fonts": [
+      {
+        "count": 7,
+        "value": "system-ui, sans-serif"
+      }
+    ],
+    "max_widths": [
+      {
+        "count": 1,
+        "value": "416px"
+      }
+    ],
+    "radii": [],
+    "shadows": [],
+    "spacing": [
+      {
+        "count": 10,
+        "value": "14px"
+      },
+      {
+        "count": 3,
+        "value": "32px"
+      },
+      {
+        "count": 2,
+        "value": "16px"
+      },
+      {
+        "count": 1,
+        "value": "225px"
+      },
+      {
+        "count": 1,
+        "value": "-44px"
+      }
+    ],
+    "text_colors": [
+      {
+        "count": 6,
+        "value": "#000000"
+      },
+      {
+        "count": 1,
+        "value": "#0000ee"
+      }
+    ]
+  },
+  "forms": [],
+  "headings": [],
+  "lang": "en",
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 416,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 416,
+            "x": 512
+          },
+          "h": 607,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 416,
+          "y": 181
+        }
+      ],
+      "page_h": 900,
+      "page_w": 1440,
+      "type": {
+        "body": 16,
+        "h1": 0,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 1440
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 416,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 416,
+            "x": 176
+          },
+          "h": 607,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 416,
+          "y": 181
+        }
+      ],
+      "page_h": 900,
+      "page_w": 768,
+      "type": {
+        "body": 16,
+        "h1": 0,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 768
+    },
+    {
+      "blocks": [
+        {
+          "column": {
+            "max_w": 416,
+            "pad": [
+              0,
+              0
+            ],
+            "w": 326,
+            "x": 32
+          },
+          "h": 722,
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "per_row": 1,
+          "tag": "main",
+          "w": 326,
+          "y": 181
+        }
+      ],
+      "page_h": 935,
+      "page_w": 390,
+      "type": {
+        "body": 16,
+        "h1": 0,
+        "h2": 0,
+        "h3": 0
+      },
+      "width": 390
+    }
+  ],
+  "links": [
+    {
+      "href": "https://iana.org/help/example-domains",
+      "text": "Learn more"
+    }
+  ],
+  "outline": [
+    {
+      "box": {
+        "h": 607,
+        "w": 416,
+        "x": 512,
+        "y": 181
+      },
+      "color": "#000000",
+      "depth": 2,
+      "display": "block",
+      "font": "16px 400",
+      "tag": "main"
+    },
+    {
+      "box": {
+        "h": 44,
+        "w": 44,
+        "x": 698,
+        "y": 181
+      },
+      "color": "#000000",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "svg"
+    },
+    {
+      "box": {
+        "h": 77,
+        "w": 416,
+        "x": 512,
+        "y": 241
+      },
+      "color": "#000000",
+      "depth": 3,
+      "font": "16px 400",
+      "tag": "p",
+      "text": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes."
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 416,
+        "x": 512,
+        "y": 334
+      },
+      "color": "#000000",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "هذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة."
+    },
+    {
+      "box": {
+        "h": 45,
+        "w": 416,
+        "x": 512,
+        "y": 393
+      },
+      "color": "#000000",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。"
+    },
+    {
+      "box": {
+        "h": 90,
+        "w": 416,
+        "x": 512,
+        "y": 451
+      },
+      "color": "#000000",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "L’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable. Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter."
+    },
+    {
+      "box": {
+        "h": 112,
+        "w": 416,
+        "x": 512,
+        "y": 555
+      },
+      "color": "#000000",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Данный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и монито"
+    },
+    {
+      "box": {
+        "h": 67,
+        "w": 416,
+        "x": 512,
+        "y": 681
+      },
+      "color": "#000000",
+      "depth": 3,
+      "font": "14px 400",
+      "tag": "p",
+      "text": "Este dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos."
+    },
+    {
+      "box": {
+        "h": 20,
+        "w": 86,
+        "x": 677,
+        "y": 764
+      },
+      "color": "#0000ee",
+      "depth": 4,
+      "font": "16px 400",
+      "href": "https://iana.org/help/example-domains",
+      "tag": "a",
+      "text": "Learn more"
+    }
+  ],
+  "own_browser": false,
+  "page": {
+    "h": 900,
+    "w": 1440
+  },
+  "sign_in_page": false,
+  "signed_in": false,
+  "signed_in_site": null,
+  "text": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes. هذا النطاق مُخصص للاستخدام في أمثلة التوثيق دون الحاجة إلى إذن. هذه ليست خدمة، يُرجى تجنب الاعتماد عليها لأغراض الاختبار والمراقبة. 该域名仅用于文档示例，无需获得许可。这并非一项服务，请勿将其用于测试和监控目的。 L’usage de ce domaine est réservé à des exemples de documentation, sans autorisation préalable. Il ne s’agit pas d’un service ; son utilisation à des fins de test ou de surveillance est à éviter. Данный домен предназначен для использования в примерах документации без необходимости получения предварительного разрешения. Это не сервис; не рекомендуется его использование для тестирования и мониторинга. Este dominio está destinado al uso en ejemplos de documentación sin necesidad de permiso. Esto no es un servicio; evitar utilizarlo para realizar pruebas o monitoreos. Learn more",
+  "title": "Example Domain",
+  "url": "http://127.0.0.1:42045/",
+  "viewport": {
+    "h": 900,
+    "w": 1440
+  }
+}

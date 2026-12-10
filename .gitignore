@@ -1,0 +1,5 @@
+# craft-anything: agent transcripts can hold account details; locks and build output are regenerated
+craft-projects/**/agent-session.jsonl
+craft-projects/**/*.lock
+craft-projects/**/node_modules/
+craft-projects/**/target/
