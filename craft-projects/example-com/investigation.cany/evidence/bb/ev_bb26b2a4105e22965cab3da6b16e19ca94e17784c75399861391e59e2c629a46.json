@@ -1,0 +1,45 @@
+{
+  "id": "ev_bb26b2a4105e22965cab3da6b16e19ca94e17784c75399861391e59e2c629a46",
+  "subject": {
+    "kind": "website",
+    "name": "https://example.com/"
+  },
+  "operation": "web_page_states_capture",
+  "params": {
+    "max_states": 4,
+    "width": 390
+  },
+  "result": {
+    "folder": "/home/user/test/craft-projects/example-com/capture/states-390",
+    "found": 0,
+    "states": [],
+    "url": "https://example.com/"
+  },
+  "summary": "https://example.com/ has no menus, pop-ups, tabs or collapsed sections to open.",
+  "confidence": "observed",
+  "authority": "our-run",
+  "environment": {
+    "clean_room": true,
+    "engine": "cdp",
+    "engine_version": "1.3",
+    "host": "linux-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "first_controls",
+      "message": "Only the first controls found are opened, one at a time; menus inside menus and hover-only menus are not."
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [
+    {
+      "kind": "url",
+      "value": "https://example.com/"
+    }
+  ],
+  "links": []
+}

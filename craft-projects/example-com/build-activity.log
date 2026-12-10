@@ -1,0 +1,25 @@
+--- Craft Anything 0.7.0: a run started 2026-12-10 03:53:04 UTC ---
+03:53:04 stage Opening https://example.com in a private browser…
+03:53:04 start web site open
+03:53:08 done  web site open (3 s)
+03:53:08 stage Photographing the page and reading its layout…
+03:53:08 start web site capture
+03:53:19 done  web site capture (11 s)
+03:53:19 stage Opening its menus, pop-ups and tabs…
+03:53:19 start web page states capture
+03:53:20 done  web page states capture
+03:53:20 start web page states capture
+03:53:20 done  web page states capture
+03:53:20 stage Getting the builder ready…
+03:53:20 stage Building the first version…
+03:53:20 note  Asking Claude Code…
+03:53:23 start Running ls -R capture checks app 2>/dev/null | head -50; cat capture/README.md
+03:53:23 done  Running ls -R capture checks app 2>/dev/null | head -50; cat capture/README.md: app: capture: README.md capture.json screenshot-1440.png screenshot-390.png screenshot-768.png states states-390 capture/states: states.json capture/states-390: states.json # Capture of https://exa
+03:53:25 start Running cat capture/capture.json; echo; cat capture/states/states.json capture/states-390/states.json | head -80
+03:53:25 done  Running cat capture/capture.json; echo; cat capture/states/states.json capture/states-390/states.json | head -80: { "a11y": { "images_without_alt": 0, "landmarks": {}, "lang": "en", "unnamed_controls": 0, "unnamed_examples": [] }, "assets": { "images": [] }, "design": { "back
+03:53:25 start Reading capture/screenshot-1440.png
+03:53:25 done  Reading capture/screenshot-1440.png
+03:53:26 start Reading capture/screenshot-768.png
+03:53:26 done  Reading capture/screenshot-768.png
+03:53:26 start Reading capture/screenshot-390.png
+03:53:26 done  Reading capture/screenshot-390.png

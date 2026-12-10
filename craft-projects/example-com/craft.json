@@ -1,0 +1,24 @@
+{
+  "version": 8,
+  "name": "example.com",
+  "request": "Recreate this website",
+  "target": {
+    "kind": "website",
+    "url": "https://example.com"
+  },
+  "stack": "Builder's choice",
+  "status": "building",
+  "note": "Building the first version…",
+  "created_ms": 1796874784685,
+  "updated_ms": 1796874800598,
+  "checks": [],
+  "agent_session": null,
+  "agent_session_by": "claude-code",
+  "capture_deep": false,
+  "allowed_actions": [],
+  "last_reply": "",
+  "asset_budget_usd": 5.0,
+  "build_budget_usd": 10.0,
+  "generate_assets": false,
+  "builder": "Claude Code"
+}
